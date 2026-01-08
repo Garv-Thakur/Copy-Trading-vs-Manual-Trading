@@ -13,7 +13,9 @@ Copy trading is a type of automated trading where investors, just like the exper
 This method opens up the market to the less experienced traders and also the traders who don't have much time without them having to do the active market analysis (like looking at charts) or doing the manual trade closure (like managing trades).
 
 The modern copy trading platforms have the ability to cover multiple markets such as forex, crypto, indices, and commodities; hence, it is still a flexible solution to the different trading styles.
+
 Get More Information From Here:https://copytrading.combiz.org/contact
+
 What Is Manual Trading?
 
 Manual trading is the oldest and most classic way of trading, where traders themselves are the only ones to do the market analysis and get the trades done. It consists of technical analysis, fundamental analysis, risk management, and consistent market monitoring.
